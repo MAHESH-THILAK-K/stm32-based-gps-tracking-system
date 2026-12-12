@@ -19,20 +19,9 @@
 
 ## 📸 PCB Preview
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="assets/gps-tracker-3d-perspective.webp" alt="3D angled view of the STM32 GPS tracker PCB" width="100%" />
-      <br />
-      <sub><b>3D Perspective View</b></sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="assets/gps-tracker-top-view.webp" alt="Top view of the STM32 GPS tracker PCB showing component placement and interfaces" width="100%" />
-      <br />
-      <sub><b>Top View — Component Layout</b></sub>
-    </td>
-  </tr>
-</table>
+<img width="1280" height="635" alt="PIC 2" src="https://github.com/user-attachments/assets/7c09f699-8490-48c8-b6e0-962ddf8383e9" />
+<img width="480" height="238" alt="PIC 1" src="https://github.com/user-attachments/assets/d105bb16-213e-4537-ac86-23ae361c12e0" />
+
 
 ---
 
